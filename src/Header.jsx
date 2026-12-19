@@ -115,7 +115,7 @@ export function Header({
             <Link to="/allProduct" onClick={closeMenu}>
               محصولات
             </Link>
-            <Link to="/About" onClick={closeMenu}>
+            <Link to="/about" onClick={closeMenu}>
               درباره ما
             </Link>
             <Link to="/contact" onClick={closeMenu}>
