@@ -1,0 +1,390 @@
+
+:root {
+  --ds-content: min(calc(100% - (var(--page-gutter) * 2)), var(--content-width));
+}
+
+/* Shared page rhythm */
+.hero,
+.categories-container,
+#Trust,
+.newProduct-wrapper.container,
+.smart-stylist,
+.product-details,
+.products-container,
+.cart-container {
+  scroll-margin-top: 24px;
+}
+
+.categories-container {
+  width: var(--ds-content);
+  max-width: var(--content-width);
+  margin-inline: auto;
+  margin-top: 45px;
+}
+
+.category {
+  gap: clamp(12px, 2vw, 24px);
+}
+
+.category-cart,
+.category-cart img {
+  border-radius: var(--radius-md);
+}
+
+.hero {
+  width: var(--ds-content);
+  max-width: var(--content-width);
+  margin: 18px auto 0;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.hero img {
+  border-radius: inherit;
+}
+
+/* New products — contained and visually aligned with the home page */
+.newProduct-wrapper.container {
+  width: var(--ds-content);
+  max-width: 1120px;
+  margin: var(--section-space) auto;
+  padding: clamp(16px, 2.2vw, 28px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: rgba(245, 248, 255, 0.82);
+  box-shadow: var(--shadow-sm);
+}
+
+.Products {
+  gap: clamp(12px, 1.7vw, 20px);
+}
+
+.Product-cart,
+.product-control {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 16px rgba(36, 52, 92, 0.045);
+}
+
+.Product-cart:hover,
+.product-control:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.Product-cart > img {
+  background: #edf4ff;
+}
+
+.Product-info {
+  color: var(--text-main);
+}
+
+.Product-title h5,
+.product-title,
+.Product-bottom span {
+  color: var(--text-main);
+}
+
+.likeIcon {
+  color: var(--primary-action);
+}
+
+.more-products button,
+.hero-btn,
+.enter-btn,
+.quantity-control .btn,
+.quantity-control .btn-product,
+.pd-add-button,
+.checkout-button,
+.button-submit button {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Smart stylist — retain its existing visual concept, align the palette */
+.smart-stylist {
+  width: var(--ds-content);
+  max-width: 1160px;
+  margin: var(--section-space) auto;
+  color: var(--text-main);
+}
+
+.stylist-intro {
+  background: linear-gradient(115deg, #24345c 0%, #31558b 100%);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.stylist-form {
+  border-color: var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.stylist-form-heading h3,
+.section-heading h4,
+.mode-card {
+  color: var(--text-main);
+}
+
+.mode-card,
+.choice-card,
+.color-option {
+  border-color: var(--border);
+}
+
+.mode-card.selected,
+.choice-card.selected,
+.style-card.selected {
+  border-color: var(--primary-action);
+  box-shadow: 0 0 0 2px rgba(36, 84, 166, 0.1);
+}
+
+/* Trust section */
+#Trust {
+  width: var(--ds-content);
+  max-width: var(--content-width);
+  margin: var(--section-space) auto;
+  gap: clamp(20px, 3vw, 40px);
+}
+
+.Trust-info p,
+.Trust-item p {
+  color: var(--text-muted);
+}
+
+/* Product listing and detail */
+.products-container {
+  width: var(--ds-content);
+  max-width: var(--content-width);
+  min-height: auto;
+  margin: 24px auto var(--section-space);
+  padding: clamp(12px, 2vw, 24px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: rgba(245, 248, 255, 0.48);
+}
+
+.product-details {
+  width: var(--ds-content);
+  max-width: var(--content-width);
+  padding: clamp(22px, 3vw, 36px) 0 var(--section-space);
+}
+
+.pd-image-box,
+.pd-feature {
+  border-radius: var(--radius-lg);
+  border-color: var(--border);
+}
+
+.pd-category {
+  color: var(--primary-action);
+}
+
+/* Cart */
+.cart-page {
+  background: transparent;
+  color: var(--text-main);
+}
+
+.cart-banner {
+  background:
+    radial-gradient(ellipse at 20% 20%, rgba(169, 201, 255, 0.28), transparent 40%),
+    radial-gradient(ellipse at 85% 80%, rgba(36, 84, 166, 0.42), transparent 45%),
+    linear-gradient(120deg, #24345c, #31558b, #24345c);
+}
+
+.cart-container {
+  width: var(--ds-content);
+  max-width: var(--content-width);
+  gap: clamp(14px, 2vw, 24px);
+  margin: 28px auto var(--section-space);
+}
+
+.cart-products,
+.cart-summary,
+.wishlist-section {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Profile — same blue family, keeping the existing glass treatment */
+.profile-layout {
+  background:
+    radial-gradient(ellipse at 10% 85%, rgba(36, 84, 166, 0.34) 0%, transparent 42%),
+    radial-gradient(ellipse at 85% 10%, rgba(169, 201, 255, 0.28) 0%, transparent 40%),
+    linear-gradient(135deg, #24345c 0%, #1e3158 55%, #142747 100%);
+}
+
+.profile-card {
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 12px 36px rgba(20, 42, 82, 0.12);
+}
+
+.profile-avatar {
+  background: var(--surface-blue);
+  color: var(--primary-action);
+}
+
+.profile-input {
+  border-color: var(--border);
+  color: var(--primary-action);
+}
+
+/* Auth form controls: use the Dremaz action blue, not a separate bright blue */
+.form-input input:focus,
+.profile-input:focus-within,
+.coupon-input input:focus {
+  border-color: var(--primary-action);
+  box-shadow: 0 0 0 3px rgba(36, 84, 166, 0.1);
+}
+
+.back-button,
+.auth-message {
+  color: var(--primary-action);
+}
+
+.back-button:hover {
+  color: var(--primary-hover);
+}
+
+/* Responsive spacing and tablet layout corrections */
+@media (max-width: 1024px) {
+  .hero {
+    width: calc(100% - 32px);
+  }
+
+  .categories-container,
+  #Trust,
+  .newProduct-wrapper.container,
+  .smart-stylist,
+  .product-details,
+  .products-container,
+  .cart-container {
+    width: calc(100% - 32px);
+  }
+
+  .pd-main {
+    gap: clamp(22px, 4vw, 38px);
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .category {
+    gap: 12px;
+  }
+
+  .category-cart {
+    min-width: 0;
+  }
+
+  .stylist-intro {
+    gap: 18px;
+    padding: 30px clamp(22px, 4vw, 36px);
+  }
+
+  .stylist-intro-decoration {
+    width: 150px;
+  }
+
+  .intro-circle {
+    width: 108px;
+    height: 108px;
+  }
+
+  .stylist-form {
+    margin-top: 20px;
+    padding: clamp(20px, 3vw, 26px);
+  }
+
+  #Trust {
+    gap: 22px;
+  }
+
+  .cart-container {
+    grid-template-columns: minmax(0, 1.35fr) minmax(250px, 0.9fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    width: calc(100% - 20px);
+    border-radius: var(--radius-md);
+  }
+
+  .categories-container,
+  #Trust,
+  .newProduct-wrapper.container,
+  .smart-stylist,
+  .product-details,
+  .products-container,
+  .cart-container {
+    width: calc(100% - 24px);
+  }
+
+  .newProduct-wrapper.container {
+    margin-block: 30px;
+    padding: 14px;
+  }
+  .categories-container{
+    margin-top: 20px;
+  }
+
+  .smart-stylist {
+    margin-block: 34px;
+  }
+
+  .stylist-intro {
+    border-radius: 18px;
+  }
+
+  .stylist-form {
+    border-radius: 18px;
+  }
+
+  .products-container {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 18px;
+  }
+
+  .product-details {
+    padding-top: 22px;
+  }
+
+  .cart-container {
+    margin-top: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .category {
+    gap: 10px;
+  }
+
+  .category-cart {
+    border-radius: 12px;
+  }
+
+  #Trust {
+    margin-block: 34px;
+    padding: 16px 8px;
+    gap: 26px;
+  }
+
+  .cart-banner {
+    min-height: 125px;
+    padding: 22px 16px;
+  }
+
+  .cart-banner h1 {
+    font-size: 24px;
+  }
+
+  .cart-products,
+  .cart-summary,
+  .wishlist-section {
+    border-radius: 16px;
+  }
+}
