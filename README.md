@@ -1,16 +1,98 @@
-# React + Vite
+✨ Dreams | Modern E-commerce Experience
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  A responsive e-commerce frontend built with React, focused on clean UI, reusable components, and a smooth shopping experience.
+</p><p align="center">
+  <a href="https://reyhanemehri.github.io/Dreams-store/">
+    <strong>🚀 Live Demo</strong>
+  </a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/ReyhaneMehri/Dreams-store">
+    <strong>📂 Repository</strong>
+  </a>
+</p>---
 
-Currently, two official plugins are available:
+🖥️ About The Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Dreams is a modern e-commerce frontend project designed to provide a simple, intuitive, and responsive shopping experience.
 
-## React Compiler
+The project focuses on building reusable React components, managing application state, handling navigation, and creating a consistent user interface across different screen sizes.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✨ Key Features
 
-## Expanding the ESLint configuration
+- Responsive UI — Optimized layouts for desktop, tablet, and mobile.
+- Product Catalog — Browse products and explore different categories.
+- Product Details — Dedicated pages for individual products.
+- Shopping Cart — Add and manage shopping cart items.
+- Wishlist — Save and manage favorite products.
+- Search & Navigation — Easily find products and navigate through the application.
+- User Interface — Login, registration, and profile interfaces.
+- Persistent Data — Local Storage for cart and favorite data.
+- Loading States — Skeleton loaders and loading feedback.
+- Reusable Components — Modular component structure for maintainability.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠️ Tech Stack
+
+Technology| Purpose
+React| Component-based UI development
+JavaScript (ES6+)| Application logic
+Vite| Development and build tooling
+React Router| Client-side navigation
+CSS3| Styling and responsive layouts
+Lucide React| Interface icons
+Fake Store API| Product data
+Local Storage| Client-side data persistence
+Git & GitHub| Version control
+
+📁 Project Setup
+
+Prerequisites
+
+- Node.js
+- npm
+
+Installation
+
+# Clone the repository
+git clone https://github.com/ReyhaneMehri/Dreams-store.git
+
+# Navigate to the project folder
+cd Dreams-store
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+
+## 📸 Project Preview
+
+### Homepage
+![Dreams Homepage](./screenshots/home.jpeg)
+
+### Products Page
+![Products Page](./screenshots/products.jpeg)
+
+### Product Details
+![Product Details](./screenshots/product-details.jpeg)
+
+
+🌍 Deployment
+
+The application is deployed with GitHub Pages.
+
+🔗 "Open Dreams Live Demo" (https://reyhanemehri.github.io/Dreams-store/)
+
+👩‍💻 Developer
+
+Reyhaneh Mehri
+
+Frontend Developer | React
+
+- GitHub: "ReyhaneMehri" (https://github.com/ReyhaneMehri)
+
+---
+
+<p align="center">
+  Designed and developed with ❤️ using React.
+</p>
