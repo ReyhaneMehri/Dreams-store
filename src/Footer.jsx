@@ -6,7 +6,7 @@ import {
   Sparkles,
   ChevronLeft,
 } from "lucide-react";
-
+import {Link} from "react-router-dom"
 import "./Footer.css";
 
 /* Artwork */
@@ -280,45 +280,44 @@ export function Footer() {
             <Sparkles size={14} />
           </h3>
 
-          <a href="/">
+          <Link to="/">
             صفحه اصلی <ChevronLeft size={13} />
-          </a>
+          </Link>
 
-          <a href="/allProduct">
+          <Link to="/allProduct">
             همه محصولات <ChevronLeft size={13} />
-          </a>
+          </Link>
 
-          <a href="/allProduct">
+          <Link to="/allProduct">
             دسته‌بندی‌ها <ChevronLeft size={13} />
-          </a>
+          </Link>
 
-          <a href="/about">
+          <Link to="/about">
             درباره ما <ChevronLeft size={13} />
-          </a>
+          </Link>
         </div>
 
-        {/* Customer links */}
         <div className="footer-column">
           <h3>
             راهنمای مشتریان
             <Sparkles size={14} />
           </h3>
 
-          <a href="#faq">
+          <Link to="#faq">
             سوالات متداول <ChevronLeft size={13} />
-          </a>
+          </Link>
 
-          <a href="/contact">
+          <Link to="/contact">
             تماس با ما <ChevronLeft size={13} />
-          </a>
+          </Link>
 
-          <a>
+          <Link>
             پیگیری سفارش <ChevronLeft size={13} />
-          </a>
+          </Link>
 
-          <a>
+          <Link>
             شرایط بازگشت <ChevronLeft size={13} />
-          </a>
+          </Link>
         </div>
         {/* Artwork */}
         <div className="footer-art-container">
