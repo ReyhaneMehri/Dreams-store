@@ -128,6 +128,7 @@
     max-width: 420px;
     gap: 15px;
     padding: 0;
+    align-items: stretch;
   }
   .login h3,
   .signup h3,
@@ -142,6 +143,8 @@
   .form-wrapper {
     min-height: 0;
     margin-bottom: 35px;
+    width: 100%;
+    box-sizing: border-box;
   }
   .form-input input {
     width: 100%;
@@ -202,6 +205,15 @@
     background: rgba(255, 255, 255, 0.15);
     color: white;
     border: 1px solid rgba(255, 255, 255, 0.25);
+  }
+  .logsign-btn{
+    gap: 65px;
+  }
+  .form-control{
+    width: 100%;
+  }
+  .form-input{
+    width: 100%;
   }
 }
 
@@ -317,6 +329,7 @@
 
   .auth-text h1 {
     font-size: 38px;
+    color: aliceblue;
     font-weight: 800;
     line-height: 1.7;
     margin: 0;
@@ -423,6 +436,7 @@
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
+    align-items: stretch;
     gap: 25px;
   }
 

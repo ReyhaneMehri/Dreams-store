@@ -14,15 +14,6 @@ function getUsers() {
   }
 }
 
-// // خواندن کاربر فعلی از Local Storage
-// function getCurrentUser() {
-//   try {
-//     return JSON.parse(localStorage.getItem("currentUser")) || null;
-//   } catch {
-//     return null;
-//   }
-// }
-
 export function Entrance({currentUser,onLogin}) {
   const [isLogin, setIsLogin] = useState(true);
   const [step, setStep] = useState("form");
